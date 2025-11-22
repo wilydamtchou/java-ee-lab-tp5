@@ -1,0 +1,10 @@
+entities\Typeclient.class
+entities\Client.class
+entities\Transactionsbancaire.class
+entities\Comptebancaire.class
+entities\Role.class
+entities\Statutcomptebancaire.class
+entities\Journalutilisateur.class
+entities\Typecomptebancaire.class
+entities\Utilisateur.class
+entities\Typetransactionsbancaire.class
